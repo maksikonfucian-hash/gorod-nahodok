@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#fcf7ed">
+<meta name="description" content="Как в игре «Город находок» устроены сохранения, реклама и работа с данными. Как изменить выбор и обратиться в поддержку.">
+<link rel="icon" href="data:,">
+<title>Город находок | Политика конфиденциальности</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#243834;--teal:#16554e;--link:#075d56;--line:#e4ddce;--soft:#51635d;--paper:#fffefa}
+body{margin:0;color:var(--ink);background:#fcf7ed;font:17px/1.62 system-ui,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+main{width:min(100%,844px);margin:auto;padding:28px 22px 40px}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #a34916;outline-offset:4px;border-radius:4px}
+.brand,.stamp,nav,.bottom{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.04em}
+.stamp{margin:0 2px 22px;justify-content:space-between}
+.small,small{font-size:14px;color:var(--soft)}
+.lens{display:inline-block;width:42px;height:42px;border-radius:14px;background:#ffcd7b;position:relative;box-shadow:inset 0 -3px #efad58}
+.lens:before,.lens:after{position:absolute;content:""}
+.lens:before{width:15px;height:15px;left:8px;top:7px;border:3px solid #214942;border-radius:50%;background:#fff5d8}
+.lens:after{width:13px;height:5px;left:23px;top:26px;background:#214942;border-radius:3px;transform:rotate(46deg)}
+article{border:1px solid var(--line);border-radius:26px;background:var(--paper);overflow:hidden}
+header{background:#e2f1e8;padding:clamp(22px,6vw,46px)}
+h1,h2{line-height:1.16;letter-spacing:-.036em;text-wrap:balance;color:#183f39}
+h1{font-size:clamp(1.38rem,5.1vw,2.7rem);margin:0;hyphens:auto}
+h2{font-size:clamp(1.23rem,3.8vw,1.58rem);margin:0 0 14px}
+p{margin:10px 0 0}
+header p{font-size:1.07em;margin-top:16px;max-width:60ch}
+nav{margin-top:22px;gap:9px}
+nav a,.email{display:inline-block;font-size:16px;font-weight:650;line-height:1.4;padding:11px 15px;border-radius:14px;background:var(--teal);color:white;text-decoration:none}
+nav a:hover,.email:hover{background:#0b433e;text-decoration:underline}
+section,footer{margin:0 clamp(18px,5.8vw,46px);padding:29px 0;scroll-margin-top:12px}
+section+section,footer{border-top:1px solid var(--line)}
+ol{padding-left:1.45em;margin:12px 0}
+li+li{margin-top:6px}
+li::marker{font-weight:700;color:var(--teal)}
+.note{background:#fff2d6;padding:14px 18px;border-radius:13px;margin-top:17px}
+.email{margin-top:15px;max-width:100%}
+.bottom{justify-content:space-between;margin-top:18px;font-size:14px;color:var(--soft)}
+@media(max-width:520px){body{font-size:16px}main{padding:18px 10px 26px}.stamp{margin:0 8px 16px;gap:8px}article{border-radius:20px}header{padding:22px 17px}section,footer{padding:22px 0}nav a{font-size:15px;padding:12px}.note{padding:12px}.bottom{margin-inline:8px}h1{font-size:clamp(1.08rem,6.1vw,1.89rem)}}
+@media print{body{font-size:11pt;background:white}main{padding:0}article{border:0}nav,.bottom a{display:none}header,section,footer{padding:10px 0;margin:0;background:white}h2{break-after:avoid}.email{background:white;color:var(--link);padding:0}.note{padding:0}}
+h3{margin:21px 0 0;font-size:1.04em;color:#183f39;line-height:1.32}
+ul{padding-left:1.4em}
+ul li+li{margin-top:12px}
+.docs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 15px}
+.docs a{flex:auto;text-align:center;padding:11px 9px;border-radius:12px;border:1px solid #d6dacd;font-weight:600;line-height:1.28;font-size:.94rem;background:#fffefa;color:var(--link);text-decoration:none}
+.docs a[aria-current]{background:#194e46;color:white;border-color:#194e46}
+.docs a:hover{text-decoration:underline}.docs a:not([aria-current]):hover{background:#e2f1e8;color:#16473e}
+.eyebrow{margin:0 0 12px;color:#24534c;text-transform:uppercase;letter-spacing:.065em;font-weight:700;font-size:.8rem}
+details{border-top:1px solid var(--line);padding:0 0 3px}
+summary{cursor:pointer;color:var(--link);font-weight:650;padding:14px 0}
+summary:focus-visible{outline:2px solid #a34916}
+details[open]{padding-bottom:17px}
+summary+p{margin-top:0}
+small,footer p{overflow-wrap:anywhere}
+@media (max-width:570px){.docs a{width:100%;font-size:15px}.stamp small{font-size:13px}.stamp{margin-bottom:13px}nav a{flex:auto;text-align:center}h1{font-size:clamp(1.05rem,5.9vw,1.9rem);text-wrap:wrap;hyphens:manual}}
+@media print{.docs{display:none}header p{font-size:1em}.note{border-left:2px solid #71523d;padding-left:9px}a{color:inherit}summary{padding:5px 0}details::details-content{content-visibility:visible}h3{break-after:avoid}}
+</style>
+</head>
+<body>
+<main id="top">
+<div class="stamp"><div class="brand"><span class="lens" aria-hidden="true"></span>Город находок</div>
+<small>Редакция от <time datetime="2026-12-17">17 декабря 2026 года</time></small></div>
+<nav class="docs" aria-label="Документы"><a href="index.html" aria-current="page">Политика конфиденциальности</a><a href="terms.html">Пользовательское соглашение</a></nav>
+<article>
+<header>
+<p class="eyebrow">Android · Версия 1.9.4</p>
+<h1>Политика конфиденциальности</h1>
+<p>«Город находок» работает без регистрации. Все 100 комнат можно пройти без интернета. Прогресс хранится на устройстве.</p>
+<p><strong>На новой установке реклама Яндекса включена.</strong> Загрузка может начаться до первого показа. Чтобы играть без рекламных запросов, отключите рекламу в главном меню до начала игры, открытия подсказок или раздела жизней.</p>
+<nav aria-label="Быстрые ссылки"><a href="#choice">Как отключить</a><a href="#delete">Как удалить данные</a><a href="#contacts">Поддержка</a></nav>
+</header>
+<section id="choice">
+<h2>1. Как отключить рекламу</h2>
+<ol>
+<li>Внизу главного меню нажмите <strong>«Реклама Яндекса · О данных»</strong> или откройте «Настройки» → «Данные игрока».</li>
+<li>Выберите <strong>«Отключить рекламу»</strong>. Если видите «Включить рекламу», она уже выключена.</li>
+</ol>
+<p>Игра перестанет запрашивать новые объявления и освободит загруженные ролики. Исчезнут рекламные паузы и возможность смотреть видео за награду. Все комнаты останутся доступны. Выбор сохраняется на устройстве после закрытия игры. Версия 1.9.4 учитывает сохранённый отказ из предыдущих версий.</p>
+<p>Включить рекламу снова можно в том же разделе. Отключение не отменяет уже отправленные запросы и не удаляет сведения, полученные сервисами ранее. <a href="#delete">Как обратиться за удалением</a>.</p>
+<p class="note"><strong>Если играет ребёнок.</strong> Отключите рекламу перед тем, как дать устройство ребёнку. Игра не проверяет возраст и не запрашивает дату рождения. Ограничения сбора данных включены для всех. Если реклама оставлена включённой, технические сведения могут передаваться и с устройства, которым пользуется ребёнок. По вопросам данных ребёнка может обратиться законный представитель.</p>
+</section>
+<section id="operator">
+<h2>2. Кто отвечает за данные</h2>
+<p><strong>Sorokin Maxim</strong> разрабатывает игру и выступает оператором персональных данных в той части, в которой организует их обработку в игре и при обращениях в поддержку. Для связи используйте <a href="mailto:cozy.sort1@gmail.com">cozy.sort1@gmail.com</a>. Политика относится к игрокам, их представителям и тем, кто обращается в поддержку. Она описывает Android-версию 1.9.4, включая тестовые сборки. Для <a href="#previous">ранних версий</a> есть отдельные пояснения.</p>
+<p>За обработку в рамках собственных сервисов отвечают соответствующие поставщики. В отношении данных, которые разработчик и Яндекс обрабатывают по договору об участии в Рекламной сети Яндекса (РСЯ), каждая сторона действует как <a href="https://yandex.ru/legal/yan_dpa_ch_ru/ru">самостоятельный оператор</a>. При использовании магазина действует также <a href="https://www.rustore.ru/help/legal/privacy-policy-users">политика RuStore</a>.</p>
+</section>
+<section id="local">
+<h2>3. Что остаётся на устройстве</h2>
+<p>Игра записывает и обновляет прогресс, незаконченные партии, результаты, награды, настройки и снимки комнат для альбома. Снимки создаются из игровой графики. Доступ к камере, личным фото и контактам не требуется. Игра не отправляет файлы сохранений и снимки в рекламные и аналитические сервисы.</p>
+<p>На устройстве также сохраняется ваш выбор в отношении рекламы. Счётчик побед и время рекламной паузы ограничивают частоту показов. Записи о выдаче наград помогают не начислять бонус повторно. Эти сведения хранятся до их изменения, удаления данных приложения или удаления игры. Автоматическое резервное копирование Android для игры отключено.</p>
+</section>
+<section id="ads">
+<h2>4. Когда и что получает Яндекс</h2>
+<p>При открытии главного меню рекламный модуль не запускается. Если реклама включена, игра может автоматически обратиться к Яндексу в обычной партии после обучения или при открытии подсказок либо раздела жизней. Запрос может произойти, даже если вы не выберете просмотр видео и объявление не появится.</p>
+<p>Видео за бонус запускаете вы. Между комнатами реклама возможна при переходе дальше после победы начиная с 10-й комнаты, максимум один раз за три победы с интервалом не менее четырёх минут. После последней комнаты такой паузы нет.</p>
+<h3>Загрузка, показ и учёт рекламы</h3>
+<p>Игра передаёт запросы сервисам ООО «ЯНДЕКС» через Yandex Mobile Ads. При соединении сервис получает IP-адрес. Могут обрабатываться технические идентификаторы приложения, установки и устройства, модель устройства, версия Android, язык, тип сети, сведения о загрузке, показе, просмотре, закрытии объявления и нажатиях. Эти данные нужны для доставки объявления, учёта показов и проверки результата просмотра для выдачи бонуса.</p>
+<p>Яндекс может привлекать аффилированных лиц и передавать сведения партнёрам в соответствии со своей <a href="https://yandex.ru/legal/confidential/ru/">политикой</a>. По IP-адресу сервис может приблизительно определить регион.</p>
+<h3>Настройки рекламного модуля и аналитики</h3>
+<p>До запуска рекламного модуля игра включает режим ограничения сбора данных, отключает геолокацию и не передаёт разрешение на персонализацию. В приложении нет разрешений на доступ к геопозиции и рекламному идентификатору Google. Ограничение этих функций не исключает сетевой обмен при загрузке рекламы.</p>
+<p>AppMetrica входит в рекламный модуль Яндекса и может запускаться вместе с ним в анонимном режиме. Игра отключает отслеживание рекламного идентификатора, определение местоположения и дополнительную отправку аналитики. В версиях 1.9.2–1.9.4 отдельная игровая аналитика не включается, события прохождения в AppMetrica не отправляются. Служебные компоненты могут обрабатывать технические данные для работы рекламы.</p>
+<p><strong>Срок.</strong> Яндекс хранит сведения до достижения целей обработки или в течение срока, необходимого по закону. Правила изложены в разделе 8 <a href="https://yandex.ru/legal/confidential/ru/">политики Яндекса</a>. Разработчик не устанавливает срок хранения в системах Яндекса. См. также <a href="https://yandex.ru/legal/mobileads_sdk_agreement/ru/">условия использования Yandex Mobile Ads</a> и <a href="https://appmetrica.yandex.ru/docs/ru/data-security/google-data-safety">описание обработки данных в AppMetrica</a>.</p>
+</section>
+<section id="grounds">
+<h2>5. На каких основаниях обрабатываются данные</h2>
+<p>В 1.9.4 игра не запрашивает отдельное согласие на рекламу при запуске. Условия показа рекламы и способ её отключения описаны в <a href="terms.html#ads">разделе 3 пользовательского соглашения</a>. Для обработки персональных данных разработчик исходит из следующих оснований Федерального закона № 152-ФЗ.</p>
+<ul>
+<li><strong>Исполнение соглашения с игроком.</strong> Разработчик использует данные для сохранения партии, учёта настроек и выдачи наград. Если у совершеннолетнего игрока включена реклама, разработчик применяет это же основание для передачи Яндексу и обработки технических данных в объёме, необходимом для загрузки, показа и учёта неперсонализированных объявлений в рамках соглашения (<a href="https://www.consultant.ru/document/cons_doc_LAW_61801/315f051396c88f1e4f827ba3f2ae313d999a1873/">п. 5 ч. 1 ст. 6</a>).</li>
+<li><strong>Поддержка.</strong> Разбор вопроса по игре и помощь в исполнении соглашения относятся к тому же основанию. Для ответа на иные инициативные обращения разработчик использует только необходимые сведения в рамках законного интереса ответить обратившемуся, если при этом не нарушаются его права и свободы (п. 7 ч. 1 ст. 6).</li>
+<li><strong>Выполнение обязанностей по закону.</strong> Рассмотрение запросов о персональных данных, их исправление, блокирование и удаление в предусмотренных законом случаях (п. 2 ч. 1 ст. 6).</li>
+</ul>
+<p>Соглашение не устанавливает оснований для обработки персональных данных несовершеннолетних в рекламных целях. Открытие страницы, начало игры или отсутствие отказа не заменяют <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/6c94959bc017ac80140621762d2ac59f6006b08c/">отдельного согласия</a>, если оно требуется законом. Рекламу можно отключить и продолжать игру.</p>
+</section>
+<section id="support">
+<h2>6. Переписка с поддержкой</h2>
+<p>Если вы пишете разработчику, он получает адрес отправителя, указанное в письме имя, дату, тему, текст и вложения. Разработчик читает и при необходимости уточняет сведения, отвечает на обращение и удаляет переписку. Для почты используется Gmail. Порядок работы сервиса описан в <a href="https://policies.google.com/privacy?hl=ru">политике Google</a>.</p>
+<p>Разработчик удаляет переписку и вложения из своего почтового ящика в течение 30 дней после решения вопроса, если закон не требует иного срока. Этот срок не распространяется на копии у отправителя. Если есть спор или обязанность сохранить отдельные материалы, хранение ограничено сроком действия соответствующего основания.</p>
+<p>Игровые данные обрабатываются автоматически на устройстве. Обращения обрабатываются с участием человека с помощью электронной почты. Для защиты данных разработчик ограничивает доступ к переписке, не публикует письма и использует только сведения, нужные для ответа. Не присылайте пароли, коды входа, копии документов или платёжные данные. На снимках экрана закройте личные сведения.</p>
+</section>
+<section id="delete">
+<h2>7. Как удалить данные и воспользоваться своими правами</h2>
+<p><strong>На телефоне.</strong> В настройках Android выберите «Приложения» → «Город находок» → «Хранилище» → «Очистить данные». Названия зависят от устройства. Это удалит прогресс и настройки, включая сохранённый отказ от рекламы. При следующем запуске 1.9.4 реклама снова будет включена по умолчанию. Очистка кеша или сброс прохождения внутри игры может оставить часть записей.</p>
+<p><strong>У разработчика.</strong> Вы или ваш представитель можете узнать, какие данные обрабатываются, запросить доступ, исправление, блокирование, прекращение обработки или удаление и отозвать ранее данное согласие. Напишите <a href="mailto:cozy.sort1@gmail.com">cozy.sort1@gmail.com</a>. Для первого обращения укажите название игры, суть запроса, а для поиска переписки также тему и примерную дату. Если потребуется подтвердить полномочия, разработчик сообщит, как это сделать.</p>
+<p>В течение 10 рабочих дней после получения надлежаще оформленного запроса о доступе разработчик предоставит сведения или мотивированный отказ. В <a href="https://www.consultant.ru/document/Cons_doc_LAW_61801/7aeb0acd5aa76dbc888a07e52ca06a92568c6e96/">предусмотренных законом случаях</a> срок может быть продлён не более чем на 5 рабочих дней с объяснением причины. При достижении цели сведения удаляются в течение 30 дней, если нет другого законного основания для хранения. Для других требований действуют сроки <a href="https://www.consultant.ru/document/Cons_doc_LAW_61801/d3fe43a7c415353b17faab255bc0de92bea127da/">ст. 21 закона № 152-ФЗ</a>.</p>
+<p><strong>В сторонних сервисах.</strong> По данным, которые Яндекс обрабатывает самостоятельно, можно обратиться по правилам <a href="https://yandex.ru/legal/confidential/ru/">Яндекса</a>. Разработчик поможет определить получателя запроса. Решения и действия оператора можно обжаловать в Роскомнадзоре или суде.</p>
+</section>
+<section id="previous">
+<h2>8. Если у вас более ранняя версия</h2>
+<details><summary>1.9.3 · Выбор на один сеанс</summary>
+<p>Реклама изначально выключена. Взрослый может открыть лупу → «Бонусы за рекламу» или «Настройки» → «Данные игрока» → «Настройки рекламы». Кнопка «Назад» закрывает условия без подключения рекламы. После нажатия «Мне есть 18 лет, я согласен» рекламный модуль подключается на текущий сеанс. Просмотр за бонус запускается отдельно.</p>
+<p>Для отзыва выберите «Настройки» → «Данные игрока» → «Отключить рекламу». После полного закрытия игры разрешение прекращается. Сворачивание может сохранить сеанс. На устройстве остаются последнее действие по рекламе, версия игры и время.</p></details>
+<details><summary>1.9.2 · Выбор при запуске</summary>
+<p>Нажмите «Без рекламы», чтобы сохранить отказ. Разрешение действует один сеанс после выбора «Я взрослый», решения примера и нажатия «Разрешить». Ответ на пример не сохраняется. Для отключения выберите «Настройки» → «Данные игрока» → «Реклама и данные» → «Отключить».</p></details>
+<details><summary>1.9.1 · Реклама и статистика</summary>
+<p>Выбор сохранялся между запусками. В меню «Реклама и статистика» нажмите «Отказаться». При разрешении рекламные паузы были возможны после каждой второй победы. AppMetrica могла получать сведения об установке, сеансах, сбоях и показах. При переходе на 1.9.2 старое разрешение не используется.</p></details>
+</section>
+<section id="site">
+<h2>9. Страницы документов</h2>
+<p>На страницах политики и соглашения нет рекламных блоков, форм и счётчиков разработчика. При открытии сайта <a href="https://docs.github.com/ru/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> регистрирует IP-адрес для безопасности. Условия и сроки хранения определяет <a href="https://docs.github.com/ru/site-policy/privacy-policies/github-general-privacy-statement">политика GitHub</a>. Работа внешних сервисов может включать обработку данных за пределами России.</p>
+<p>Обновления этой политики публикуются по прежнему адресу. Дата редакции указана вверху. Предыдущие действия игрока оцениваются с учётом условий и настроек, действовавших на тот момент.</p>
+</section>
+<footer id="contacts">
+<h2>Поддержка и вопросы о данных</h2>
+<p>Разработчик и ответственный за обработку персональных данных<br><strong>Sorokin Maxim</strong></p>
+<a class="email" href="mailto:cozy.sort1@gmail.com">cozy.sort1@gmail.com</a>
+<p><a href="terms.html">Пользовательское соглашение</a></p>
+</footer>
+</article>
+<div class="bottom"><span>Город находок · <bdi>com.collectgame.pretzelbakery</bdi></span><a href="#top">Наверх ↑</a></div>
+</main>
+</body>
+</html>
