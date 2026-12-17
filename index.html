@@ -50,9 +50,9 @@ h3{margin:21px 0 0;font-size:1.04em;color:#183f39;line-height:1.32}
 ul{padding-left:1.4em}
 ul li+li{margin-top:12px}
 .docs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 15px}
-.docs a{flex:auto;text-align:center;padding:11px 9px;border-radius:12px;border:1px solid #d6dacd;font-weight:600;line-height:1.28;font-size:.94rem;background:#fffefa;text-decoration:none}
+.docs a{flex:auto;text-align:center;padding:11px 9px;border-radius:12px;border:1px solid #d6dacd;font-weight:600;line-height:1.28;font-size:.94rem;background:#fffefa;color:var(--link);text-decoration:none}
 .docs a[aria-current]{background:#194e46;color:white;border-color:#194e46}
-.docs a:hover{text-decoration:underline}
+.docs a:hover{text-decoration:underline}.docs a:not([aria-current]):hover{background:#e2f1e8;color:#16473e}
 .eyebrow{margin:0 0 12px;color:#24534c;text-transform:uppercase;letter-spacing:.065em;font-weight:700;font-size:.8rem}
 details{border-top:1px solid var(--line);padding:0 0 3px}
 summary{cursor:pointer;color:var(--link);font-weight:650;padding:14px 0}
@@ -60,7 +60,7 @@ summary:focus-visible{outline:2px solid #a34916}
 details[open]{padding-bottom:17px}
 summary+p{margin-top:0}
 small,footer p{overflow-wrap:anywhere}
-@media (max-width:570px){.docs a{width:100%;font-size:15px}.stamp small{font-size:13px}.stamp{margin-bottom:13px}nav a{flex:auto;text-align:center}h1{font-size:clamp(1.05rem,5.9vw,1.9rem)}}
+@media (max-width:570px){.docs a{width:100%;font-size:15px}.stamp small{font-size:13px}.stamp{margin-bottom:13px}nav a{flex:auto;text-align:center}h1{font-size:clamp(1.05rem,5.9vw,1.9rem);text-wrap:wrap;hyphens:manual}}
 @media print{.docs{display:none}header p{font-size:1em}.note{border-left:2px solid #71523d;padding-left:9px}a{color:inherit}summary{padding:5px 0}details::details-content{content-visibility:visible}h3{break-after:avoid}}
 </style>
 </head>
